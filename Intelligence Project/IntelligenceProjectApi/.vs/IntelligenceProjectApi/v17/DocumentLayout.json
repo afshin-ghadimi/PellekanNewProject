@@ -1,0 +1,44 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "\\\\Mac\\Home\\Desktop\\project\\PellekanApiNewProject\\Intelligence Project\\IntelligenceProjectApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DFA24742-595A-4D32-8127-088F5FB2C80A}|IntelligenceProjectApi\\IntelligenceProjectApi.csproj|\\\\mac\\home\\desktop\\project\\pellekanapinewproject\\intelligence project\\intelligenceprojectapi\\intelligenceprojectapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "\\\\Mac\\Home\\Desktop\\project\\PellekanApiNewProject\\Intelligence Project\\IntelligenceProjectApi\\IntelligenceProjectApi\\Program.cs",
+              "RelativeDocumentMoniker": "IntelligenceProjectApi\\Program.cs",
+              "ToolTip": "\\\\Mac\\Home\\Desktop\\project\\PellekanApiNewProject\\Intelligence Project\\IntelligenceProjectApi\\IntelligenceProjectApi\\Program.cs",
+              "RelativeToolTip": "IntelligenceProjectApi\\Program.cs",
+              "ViewState": "AgIAAAEAAACAPzMzMzPbvx4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T09:48:14.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

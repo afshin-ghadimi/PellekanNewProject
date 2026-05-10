@@ -1,0 +1,44 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "\\\\Mac\\Home\\Desktop\\project\\PellekanApiNewProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{94D90CA8-6E24-49EA-BC54-DDAE29CD099D}|PellekanApiNewProject\\PellekanApiNewProject.csproj|\\\\mac\\home\\desktop\\project\\pellekanapinewproject\\pellekanapinewproject\\repositories\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthRepository.cs",
+              "DocumentMoniker": "\\\\Mac\\Home\\Desktop\\project\\PellekanApiNewProject\\PellekanApiNewProject\\Repositories\\AuthRepository.cs",
+              "RelativeDocumentMoniker": "PellekanApiNewProject\\Repositories\\AuthRepository.cs",
+              "ToolTip": "\\\\Mac\\Home\\Desktop\\project\\PellekanApiNewProject\\PellekanApiNewProject\\Repositories\\AuthRepository.cs",
+              "RelativeToolTip": "PellekanApiNewProject\\Repositories\\AuthRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T14:22:27.928Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
